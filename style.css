@@ -1,0 +1,219 @@
+body {
+  font-family: 'Bebas Neue', sans-serif;
+  background-color: #0A192F;
+  color: #FFFFFF;
+  font-family: 'Bebas Neue', sans-serif;
+}
+
+main{
+    text-align: center;
+}
+
+header {
+  background-color: #0A192F;
+  color: #FFFFFF;
+  padding: 20px;
+  text-align: center;
+}
+
+footer{
+    text-align: center;
+}
+
+section {
+  background-color: #F0F4F8;
+  color: #0A192F;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;                  
+  background-color: #010626;
+  padding: 1rem;
+  flex-wrap: wrap;              
+}
+
+.menu a {
+  color: #A1A2A6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: white;
+}
+
+.imagenes {
+    max-width: 10%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+#imgprincipal{
+    max-width: 40%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.imgproductos{
+    max-width: 23%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (min-width: 1024px) {
+  .imagenes { max-width: 18%; }
+  #imgprincipal { max-width: 60%; }
+  .imgproductos { max-width: 38%; }
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .imagenes { max-width: 35%; }
+  #imgprincipal { max-width: 80%; }
+  .imgproductos { max-width: 48%; }
+}
+
+
+@media (max-width: 767px) {
+  body { font-size: 1rem; }
+  .menu { flex-direction: column; align-items: center; gap: .75rem; }
+  main { padding: 0 16px; }
+  .imagenes { max-width: 70%; }
+  #imgprincipal { max-width: 100%; }
+  .imgproductos { max-width: 100%; }
+}
+
+.carta-prod {
+  background: #0f2442;
+  border-radius: 10px;
+  padding: 12px;
+  margin: 12px auto;
+  max-width: 680px;
+}
+
+.promo-intro,
+.promo-form {
+  background: #F0F4F8 !important;
+  color: #0A192F !important;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  opacity: 1 !important;          
+}
+
+.promo-form h2,
+.promo-intro p,
+.promo-form p,
+.promo-form label,
+.promo-form .tabla th,
+.promo-form .tabla td {
+  color: #0A192F !important;
+}
+
+
+.promo-form select,
+.promo-form input[type="number"] {
+  width: 100%;
+  height: 44px;
+  line-height: 44px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,.2);
+  background: #fff;
+  color: #0A192F;
+}
+
+/* Botones */
+.promo-form .btn,
+.promo-form .btn-sec,
+.promo-form .btn-mini {
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 800;
+  letter-spacing: .3px;
+  background: #1b3a6b;    
+  color: #fff;
+  cursor: pointer;
+}
+.promo-form .btn:hover { background: #244c88; }
+.promo-form .btn-sec { background: #132a50; }
+.promo-form .btn-sec:hover { background: #183568; }
+
+
+.promo-form .card { 
+  background: transparent;
+  border: none;
+  padding: 0;
+  position: static;
+  overflow: visible;
+}
+
+
+.promo-form .grid {
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) 140px 160px; 
+  gap: 12px;
+  align-items: end;
+  margin-bottom: 14px;
+}
+.promo-form .grid .btn {
+  width: 100%;
+  align-self: end;
+  justify-self: end;
+}
+
+.promo-form .promo-tipo {
+  display: flex; flex-wrap: wrap; gap: 14px; align-items: center;
+  margin: 8px 0 12px;
+  background: rgba(0,0,0,.04);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+
+.promo-form .tabla-wrap { overflow-x: auto; }
+.promo-form .tabla {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 6px;
+}
+.promo-form .tabla th, .promo-form .tabla td {
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(0,0,0,.12);
+}
+.promo-form .right { text-align: right; }
+.promo-form .total-final { font-size: 1.2rem; font-weight: 800; }
+
+
+.promo-form .acciones {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+.promo-form #mensajePromo { min-height: 1.25em; }
+
+@media (max-width: 900px) {
+  .promo-form .grid { grid-template-columns: 1fr 1fr; }
+  .promo-form .grid .btn { grid-column: 1 / -1; justify-self: stretch; }
+  .promo-form .acciones { grid-template-columns: 1fr; }
+}
+@media (max-width: 540px) {
+  .promo-form .grid { grid-template-columns: 1fr; }
+}

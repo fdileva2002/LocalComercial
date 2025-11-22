@@ -1,0 +1,103 @@
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" type="image/png" href="img/icon.png"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet"/>
+  <title>TechHouse - Promociones</title>
+</head>
+<body>
+  <header>
+    <nav class="menu">
+      <a href="index.html">HOME</a>
+      <a href="productos.html">Productos</a>
+      <a href="promociones.html">Promociones</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <h1>Promociones</h1>
+  </header>
+
+  <main>
+    <section class="promo-intro">
+      <p>Elegí productos y aplicá una promoción. Te mostramos el total, el descuento y cuánto ahorrás.</p>
+      <ul class="promo-lista">
+        <li><strong>Promo A:</strong> Llevá 2 y obtené <strong>50% en el segundo</strong>.</li>
+        <li><strong>Promo B:</strong> <strong>3x2</strong> en productos seleccionados.</li>
+        <li><strong>Promo C:</strong> <strong>10% OFF</strong> por compras superiores a <strong>$3.000.000</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="promo-form" aria-labelledby="calc-title">
+      <h2 id="calc-title">Calculadora de Promos</h2>
+
+      <div class="card">
+        <div class="grid">
+          <label>
+            Producto
+            <select id="productoSelect"></select>
+          </label>
+
+          <label>
+            Cantidad
+            <input id="cantidadInput" type="number" min="1" value="1" />
+          </label>
+
+          <button id="agregarBtn" class="btn">Agregar</button>
+        </div>
+
+        <div class="promo-tipo">
+          <p>Elegí una promoción:</p>
+          <label><input type="radio" name="promo" value="B50" checked/> A) 50% en el segundo</label>
+          <label><input type="radio" name="promo" value="3x2"/> B) 3x2</label>
+          <label><input type="radio" name="promo" value="10OFF30000"/> C) 10% OFF &gt; $3.000.000</label>
+        </div>
+
+        <div class="tabla-wrap">
+          <table class="tabla" aria-describedby="calc-title">
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Cant.</th>
+                <th>Subtotal</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="carritoBody"></tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3" class="right">Total sin descuento</td>
+                <td id="totalBruto">$0</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td colspan="3" class="right">Descuento aplicado</td>
+                <td id="descuento">$0</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td colspan="3" class="right total-final">Total final</td>
+                <td id="totalFinal" class="total-final">$0</td>
+                <td></td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div class="acciones">
+          <button id="vaciarBtn" class="btn btn-sec">Vaciar</button>
+          <p id="mensajePromo" class="mensaje"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Derechos reservados</p>
+  </footer>
+
+  <script src="promociones.js" defer></script>
+</body>
+</html>
